@@ -7,9 +7,9 @@ We build mobile and web applications.
 
 ### Apps
 
-[Digital Student Access System](https://github.com/githappens41) · ASP.NET Core MVC
+[Digital Student Access System](https://github.com/githappens41/DSAS_Web) · ASP.NET Core MVC
 
-[Digital Student Access System](https://github.com/githappens41) · Flutter Mobile App
+[Digital Student Access System](https://github.com/githappens41/DSAS_Mobile) · Flutter Mobile App
 
 ---
 
